@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+
+    background-color: antiquewhite;
+}
+.container{
+    width: 90%;
+    max-width: 700px;
+    background-color: paleturquoise;
+    border: 2px solid white;
+    margin: 40px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 3rem;
+}
+.quiz-content{
+    margin-left: 20px;
+}
+.question-number{
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+.question{
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.options{
+    display: flex;
+    flex-direction: column;
+justify-content: center;
+/* margin-left: 2rem; */
+}
+label{
+    margin: 10px;
+     padding: 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+
+}
+.next-btn{
+           padding: 9px 20px;
+           border-radius: 6px;
+           border: none;
+align-self: flex-end;
+background-color: blue;
+color: white;
+font-weight: 600;
+
+        transition: 0.2s;
+        }
+.next-btn:hover{
+    background-color:rgb(7, 7, 165);
+color: white;
+cursor: pointer;
+}
+label:hover:not(:has(input:checked)){
+font-weight: 600;
+background-color: white;
+}
+label:has(input:checked){
+background-color: brown;
+color: white;
+}
+
