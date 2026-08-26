@@ -5,12 +5,13 @@
 }
 body{
 
-    background-color: antiquewhite;
+    background-color: #C589E8;
+    
 }
 .container{
     width: 90%;
     max-width: 700px;
-    background-color: paleturquoise;
+    background-color: #e0bdf4;
     border: 2px solid white;
     margin: 40px auto;
     padding: 30px;
@@ -19,6 +20,7 @@ body{
 
 }
 h1{
+    color: #5c058e;
     text-align: center;
     margin-bottom: 20px;
     font-size: 3rem;
@@ -27,14 +29,20 @@ h1{
     margin-left: 20px;
 }
 .question-number{
+        color: #5c058e;
+
     margin-bottom: 25px;
     font-size: 2rem;
 }
 .question{
+        color: #5c058e;
+
     margin-bottom: 30px;
     font-size: 20px;
 }
 .options{
+        color: #5c058e;
+
     display: flex;
     flex-direction: column;
 justify-content: center;
@@ -43,7 +51,7 @@ justify-content: center;
 label{
     margin: 10px;
      padding: 15px;
-    border: 1px solid black;
+    border: 1px solid #5c058e;
     border-radius: 5px;
     cursor: pointer;
     transition: 0.2s;
@@ -54,14 +62,14 @@ label{
            border-radius: 6px;
            border: none;
 align-self: flex-end;
-background-color: blue;
+background-color: #6d05a9;
 color: white;
 font-weight: 600;
 
         transition: 0.2s;
         }
 .next-btn:hover{
-    background-color:rgb(7, 7, 165);
+    background-color:#9303e6;
 color: white;
 cursor: pointer;
 }
@@ -70,7 +78,27 @@ font-weight: 600;
 background-color: white;
 }
 label:has(input:checked){
-background-color: brown;
+background-color: #9303e6;
 color: white;
 }
 
+.restart-btn{
+           padding: 9px 20px;
+           border-radius: 6px;
+           border: none;
+align-self: flex-start;
+background-color: #6d05a9;
+color: white;
+font-weight: 600;
+
+        transition: 0.2s;
+        }
+.restart-btn:hover{
+    background-color:#9303e6;
+color: white;
+cursor: pointer;
+}
+#score{
+  color: #6d05a9;
+
+}
