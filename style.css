@@ -1,104 +1,192 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
 
-    background-color: #C589E8;
-    
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #243891, #764ba2);
+    font-family: Arial, sans-serif;
+    padding: 10px;
 }
-.container{
+
+.container {
     width: 90%;
-    max-width: 700px;
-    background-color: #e0bdf4;
-    border: 2px solid white;
+    max-width: 650px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
     margin: 40px auto;
     padding: 30px;
     display: flex;
     flex-direction: column;
 
 }
-h1{
-    color: #5c058e;
+
+.heading {
     text-align: center;
-    margin-bottom: 20px;
-    font-size: 3rem;
-}
-.quiz-content{
-    margin-left: 20px;
-}
-.question-number{
-        color: #5c058e;
-
-    margin-bottom: 25px;
-    font-size: 2rem;
-}
-.question{
-        color: #5c058e;
-
     margin-bottom: 30px;
-    font-size: 20px;
 }
-.options{
-        color: #5c058e;
+
+h1 {
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-size: 38px;
+}
+
+
+.question-number {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.question {
+    color: #1e293b;
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.options {
 
     display: flex;
     flex-direction: column;
-justify-content: center;
-/* margin-left: 2rem; */
+    gap: 14px;
 }
-label{
+
+.options label {
+    display: flex;
+    align-items: center;
     margin: 10px;
-     padding: 15px;
-    border: 1px solid #5c058e;
-    border-radius: 5px;
+    padding: 17px 18px;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    background: white;
     cursor: pointer;
-    transition: 0.2s;
+    transition: all 0.2s;
 
 }
-.next-btn{
-           padding: 9px 20px;
-           border-radius: 6px;
-           border: none;
-align-self: flex-end;
-background-color: #6d05a9;
-color: white;
-font-weight: 600;
 
-        transition: 0.2s;
-        }
-.next-btn:hover{
-    background-color:#9303e6;
-color: white;
-cursor: pointer;
-}
-label:hover:not(:has(input:checked)){
-font-weight: 600;
-background-color: white;
-}
-label:has(input:checked){
-background-color: #9303e6;
-color: white;
+.options label:hover {
+    border-color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.15);
 }
 
-.restart-btn{
-           padding: 9px 20px;
-           border-radius: 6px;
-           border: none;
-align-self: flex-start;
-background-color: #6d05a9;
-color: white;
-font-weight: 600;
-
-        transition: 0.2s;
-        }
-.restart-btn:hover{
-    background-color:#9303e6;
-color: white;
-cursor: pointer;
+.options label:has(input:checked) {
+    border-color: #667eea;
+    background: #eef2ff;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.15);
 }
-#score{
-  color: #6d05a9;
 
+.options input {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    accent-color: #667eea;
+}
+
+.options span {
+    font-size: 16px;
+    color: #334155;
+}
+
+.buttons {
+    display: flex;
+    margin-top: 28px;
+    gap: 15px;
+}
+
+.next-btn,
+.restart-btn {
+    flex: 1;
+    padding: 9px 18px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.next-btn {
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.35);
+
+}
+
+.next-btn:active {
+    transform: translateY(0);
+}
+
+
+.restart-btn {
+    background: white;
+    color: #667eea;
+    border: 2px solid #667eea;
+
+}
+
+.restart-btn:hover {
+    background: #eef2ff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.15);
+}
+
+.restart-btn:active {
+    transform: translateY(0);
+}
+
+#score {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #667eea;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .heading h1 {
+        font-size: 30px;
+    }
+
+    .question {
+        font-size: 20px;
+    }
+
+    .options label {
+        padding: 15px;
+    }
+
+    .options span {
+        font-size: 15px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .next-btn,
+    .restart-btn {
+        width: 100%;
+    }
 }
